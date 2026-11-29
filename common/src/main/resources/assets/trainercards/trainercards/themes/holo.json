@@ -1,0 +1,11 @@
+{
+  "name": "Holo Foil",
+  "background": { "colors": ["#ffd7f3", "#dcd6ff", "#cdf2ff", "#d4ffe9", "#fff2cc"], "angle": 120, "vignette": 0.08, "grain": 0.05 },
+  "patterns": [
+    { "type": "stripes", "color": "#ffffff", "opacity": 0.22 },
+    { "type": "sparkles", "colors": ["#ffffff", "#fff6c2"], "opacity": 0.9, "seed": 31 },
+    { "type": "stars", "colors": ["#ffffff"], "opacity": 0.5, "seed": 2 }
+  ],
+  "panel": { "color": "#ffffff73", "border": "#ffffffee", "radius": 30, "glow": 0.5, "shadow": "#6a4cff22" },
+  "text": { "primary": "#2a2145", "secondary": "#6b5f92", "accent": "#7b4dff", "on_accent": "#ffffff", "shiny": "#e39b00", "shadow": 0 }
+}

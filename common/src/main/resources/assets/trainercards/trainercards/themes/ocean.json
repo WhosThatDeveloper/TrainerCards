@@ -1,0 +1,11 @@
+{
+  "name": "Ocean",
+  "background": { "colors": ["#021428", "#073c63", "#0a6a87", "#118da0"], "angle": 100, "vignette": 0.35, "grain": 0.05 },
+  "patterns": [
+    { "type": "waves", "colors": ["#7ef0ff14", "#ffffff0d", "#3fd0ff12"], "opacity": 1 },
+    { "type": "stars", "colors": ["#c9fbff"], "opacity": 0.35, "seed": 9, "scale": 0.8 }
+  ],
+  "panel": { "color": "#02142833", "border": "#a8f4ff33", "radius": 30, "glow": 0.55, "shadow": "#00000055" },
+  "text": { "primary": "#f2feff", "secondary": "#b4e6f0", "accent": "#7ef0ff", "on_accent": "#032033", "shiny": "#ffe36b" },
+  "type_colors": { "ice": "#a8ecff" }
+}

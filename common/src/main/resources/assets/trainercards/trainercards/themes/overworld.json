@@ -1,0 +1,7 @@
+{
+  "name": "Overworld",
+  "background": { "colors": ["#6fb7ff", "#a6d6ff"], "angle": 90, "texture": "trainercards:textures/card/overworld.png", "texture_mode": "cover", "vignette": 0.2, "grain": 0.03 },
+  "header": { "scrim": "#0a142494", "chip": "#0f1a2ad9" },
+  "panel": { "color": "#0f1a2af0", "border": "#ffffff3d", "radius": 18, "glow": 0.5, "shadow": "#0000004d" },
+  "text": { "primary": "#ffffff", "secondary": "#d9ecff", "accent": "#7ee05a", "on_accent": "#10260a", "shiny": "#ffe066", "male": "#8cc4ff", "shadow": 0.5 }
+}

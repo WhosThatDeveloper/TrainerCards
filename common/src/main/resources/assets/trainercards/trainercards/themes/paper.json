@@ -1,0 +1,11 @@
+{
+  "name": "Paper",
+  "background": { "colors": ["#f7f1e3", "#efe5cf"], "angle": 90, "vignette": 0.1, "grain": 0.09 },
+  "patterns": [
+    { "type": "grid", "color": "#5b4a2f", "opacity": 0.05 },
+    { "type": "rings", "color": "#d9483b", "opacity": 0.06 }
+  ],
+  "panel": { "color": "#ffffffb3", "border": "#3b2f1f1c", "radius": 22, "glow": 0.35, "shadow": "#3b2f1f1f" },
+  "text": { "primary": "#2b2620", "secondary": "#7a6c58", "accent": "#d9483b", "on_accent": "#fffaf0", "shiny": "#d39200", "shadow": 0 },
+  "frame": { "color": "#2b26201f", "width": 3 }
+}

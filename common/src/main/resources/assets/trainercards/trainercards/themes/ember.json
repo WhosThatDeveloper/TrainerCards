@@ -1,0 +1,10 @@
+{
+  "name": "Ember",
+  "background": { "colors": ["#1d0607", "#5c1210", "#c2421c", "#f08a2c"], "angle": 160, "vignette": 0.45, "grain": 0.06 },
+  "patterns": [
+    { "type": "rays", "color": "#ffd9a0", "opacity": 0.06 },
+    { "type": "sparkles", "colors": ["#ffd27a", "#fff1c9"], "opacity": 0.5, "seed": 21, "density": 0.5 }
+  ],
+  "panel": { "color": "#1a050526", "border": "#ffd5a03a", "radius": 30, "glow": 0.55, "shadow": "#00000066" },
+  "text": { "primary": "#fff7ef", "secondary": "#ffdcc2", "accent": "#ffd36e", "on_accent": "#3a0d06", "shiny": "#fff07a" }
+}

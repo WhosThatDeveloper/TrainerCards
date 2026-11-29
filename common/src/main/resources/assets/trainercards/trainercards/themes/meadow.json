@@ -1,0 +1,10 @@
+{
+  "name": "Meadow",
+  "background": { "colors": ["#f3fbe9", "#cfeec4", "#9fdcc1"], "angle": 115, "vignette": 0.12, "grain": 0.04 },
+  "patterns": [
+    { "type": "blobs", "colors": ["#ffffffaa", "#ffe9a066", "#7fd6ff44"], "opacity": 1, "seed": 5 },
+    { "type": "hex", "color": "#ffffff", "opacity": 0.45, "scale": 1.2 }
+  ],
+  "panel": { "color": "#ffffff8c", "border": "#ffffffe6", "radius": 30, "glow": 0.5, "shadow": "#1f5a3a26" },
+  "text": { "primary": "#14321f", "secondary": "#47705a", "accent": "#1f8a5b", "on_accent": "#ffffff", "shiny": "#e3a008", "shadow": 0 }
+}

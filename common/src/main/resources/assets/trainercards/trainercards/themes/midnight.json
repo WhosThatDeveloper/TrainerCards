@@ -1,0 +1,10 @@
+{
+  "name": "Midnight",
+  "background": { "colors": ["#0d1330", "#1c1650", "#3a1352"], "angle": 125, "vignette": 0.4, "grain": 0.05 },
+  "patterns": [
+    { "type": "blobs", "colors": ["#5b3cff55", "#ff4fa333", "#2fd5ff33"], "opacity": 1, "seed": 11 },
+    { "type": "stars", "colors": ["#ffffff", "#ffe9a8", "#bcd2ff"], "opacity": 0.75, "seed": 3 }
+  ],
+  "panel": { "color": "#ffffff12", "border": "#ffffff2e", "radius": 30, "glow": 0.6, "shadow": "#00000055" },
+  "text": { "primary": "#ffffff", "secondary": "#b7bfe6", "accent": "#ffcf5a", "on_accent": "#1d1640", "shiny": "#ffd45c" }
+}

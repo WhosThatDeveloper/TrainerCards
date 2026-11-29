@@ -1,5 +1,9 @@
 # Trainer Cards
 
+[![Modrinth](https://img.shields.io/modrinth/dt/trainercards?logo=modrinth&label=Modrinth&color=00AF5C)](https://modrinth.com/mod/trainercards) [![GitHub release](https://img.shields.io/github/v/release/WhosThatDeveloper/TrainerCards?logo=github&label=GitHub)](https://github.com/WhosThatDeveloper/TrainerCards/releases)
+
+**Download:** [Modrinth](https://modrinth.com/mod/trainercards) · [GitHub releases](https://github.com/WhosThatDeveloper/TrainerCards/releases)
+
 Turn your Pokémon team into a card you can share. Type `/card` and you get a picture of your party: each Pokémon's own 3D model, its name, level, types, gender and shiny status, plus your name, your face, your Pokédex count and your playtime. Save it with one click, and it is on your clipboard ready to paste into Discord.
 
 **Works with: Pixelmon · Cobblemon · NeoForge · Fabric**

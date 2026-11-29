@@ -19,7 +19,7 @@ There are 7 themes and two layouts: landscape for Discord, portrait for phones.
 It's client-side, so it works in single player and on any server. If the server has it too, `/card <player>` shows a friend's card. Everyone chooses their own privacy (public, hide stats, or hidden), and server owners can add a watermark or lock a theme from a server resource pack.
 
 - Pixelmon 9.4.2+ on NeoForge 1.21.1 (the same jar also works with Cobblemon)
-- Download: https://github.com/WhosThatDeveloper/TrainerCards/releases
+- Download: https://modrinth.com/mod/trainercards (or GitHub: https://github.com/WhosThatDeveloper/TrainerCards/releases)
 - Source and theme guide: https://github.com/WhosThatDeveloper/TrainerCards
 
 Feedback and theme ideas welcome. Show me your teams!

@@ -15,7 +15,7 @@ Type `/card` (or press **J**) and you get a card of your party, with every Poké
 • With the mod on the server: `/card <player>` shows a friend's team. Everyone picks their own privacy, and servers can add a watermark or a theme of their own
 • Make your own theme with a small JSON file in a resource pack
 
-Free and open source (MPL-2.0): https://github.com/WhosThatDeveloper/TrainerCards/releases
+Free and open source (MPL-2.0): https://modrinth.com/mod/trainercards (also on GitHub: https://github.com/WhosThatDeveloper/TrainerCards/releases)
 
 Share your cards below!
 

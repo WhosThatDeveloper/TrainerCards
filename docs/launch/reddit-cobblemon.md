@@ -17,7 +17,7 @@ Post type: image post with `docs/images/cobblemon.png`, a card made with Cobblem
 
 Cobblemon 1.8, Minecraft 1.21.1, Fabric or NeoForge (one jar).
 
-Download: https://github.com/WhosThatDeveloper/TrainerCards/releases
+Download: https://modrinth.com/mod/trainercards (or GitHub: https://github.com/WhosThatDeveloper/TrainerCards/releases)
 Source: https://github.com/WhosThatDeveloper/TrainerCards
 
 Would love to see your teams in the comments!

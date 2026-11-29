@@ -16,6 +16,7 @@ Turn your Pokémon team into a shareable trainer card: real 3D models, 7 themes,
   - Fabric: Cobblemon and Fabric API (both required).
   - Kotlin for Forge comes with Cobblemon on NeoForge.
 - **Licence:** MPL-2.0
+- **Modrinth:** https://modrinth.com/mod/trainercards
 - **Source:** https://github.com/WhosThatDeveloper/TrainerCards
 - **Issues:** https://github.com/WhosThatDeveloper/TrainerCards/issues
 

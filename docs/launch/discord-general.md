@@ -15,7 +15,7 @@ Type `/card` (or press **J**) and get a card of your party: every Pokémon's rea
 • With the mod on the server too: `/card <player>` to see a friend's team. Everyone picks their own privacy, and servers can add a watermark or their own theme
 • Themes are plain JSON in a resource pack, so you can make your own
 
-Download (free, open source, MPL-2.0): https://github.com/WhosThatDeveloper/TrainerCards/releases
+Download (free, open source, MPL-2.0): https://modrinth.com/mod/trainercards (also on GitHub: https://github.com/WhosThatDeveloper/TrainerCards/releases)
 
 Post your cards, I'd love to see them!
 

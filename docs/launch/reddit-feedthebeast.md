@@ -20,7 +20,7 @@ How it works:
 
 Links:
 
-- Download: https://github.com/WhosThatDeveloper/TrainerCards/releases
+- Download: https://modrinth.com/mod/trainercards (or GitHub: https://github.com/WhosThatDeveloper/TrainerCards/releases)
 - Source (MPL-2.0): https://github.com/WhosThatDeveloper/TrainerCards
 
 *Unofficial addon, not affiliated with the Pixelmon or Cobblemon teams, Nintendo, Game Freak or The Pokémon Company.*
